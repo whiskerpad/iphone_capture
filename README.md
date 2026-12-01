@@ -1,5 +1,23 @@
 # iphone_capture
 
+## Overview (English)
+
+Use an iPhone camera as a webcam for a Windows PC with **Safari only**. No app is installed on the iPhone.
+
+- A small Python server on the PC creates a local certificate authority, so Safari can use the camera over HTTPS.
+- Live video over WebRTC (about 1080p / 30 fps; 4K selectable), plus still-image transfer.
+- Add the receiving page to OBS as a Browser source, then use the OBS Virtual Camera in Zoom, Teams, etc.
+- Control the iPhone camera from the PC page (start/stop, capture, front/back, resolution, microphone).
+- Works over the same Wi-Fi or over USB (iPhone Personal Hotspot).
+
+Requirements: Windows PC with Python 3.8+, iPhone with Safari, and OBS Studio if you use it as a camera in other apps. The documentation is in Japanese.
+
+### Blog post (in Japanese) / ブログ記事
+
+- [Using an iPhone as a Windows webcam: no app, OBS support, free](https://survivor2026fire.com/2026/09/24/iphone-webcam-windows-no-app/) — iPhoneをWindowsのWebカメラにする方法【アプリ不要・OBS対応・無料】
+
+---
+
 iPhoneのSafariだけで、iPhoneのカメラをWindows PCの「Webカメラ」として使うためのツールです。iPhoneにアプリは入れません。
 
 - 静止画の転送（高解像度撮影・カメラロールから送信）
